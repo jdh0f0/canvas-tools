@@ -453,5 +453,245 @@ Support the explanation with one or more credible scholarly or authoritative sou
 
 Do not make the visual itself. I will verify the explanation against a credible source, then paste the Napkin-ready text into Napkin and inspect the resulting visual.`
     },
-    
+ /* =========================================================
+   FAM 690 — COPY-ENABLED HOMEWORK PROMPTS
+   ========================================================= */
+
+    "690-hw10-instruments-research-sage": {
+        title: "Identify Instruments — Research Sage",
+        text: `Please identify the most prominent instruments used in scientific research on [insert topic] over the past few decades. Include the instrument name, authors, number of items, a few example items, and psychometric properties for each.`
+    },
+
+    "690-hw10-instruments-scite": {
+        title: "Identify Instruments — Scite",
+        text: `What are the best instruments for measuring [insert topic/variable]?`
+    },
+
+    "690-hw11-analytical-approach": {
+        title: "Analytical Approach Review",
+        text: `I’m developing the analytical approach section of my research proposal. Ask me to paste what I’ve written. Then: (1) identify what is missing or unclear for my design and hypotheses, (2) propose a better structure if needed, and (3) suggest specific edits to improve clarity, coherence, conciseness, and future tense. If you don't remember my hypotheses, I can provide those too, upon request.`
+    },
+
+    "690-hw02-literature-search": {
+        title: "Identify Search Terms",
+        text: `I'm doing a literature search for a research paper. One question at a time, ask me to (1) provide my preliminary research scope and (2) identify which database I want to use (give me a choice of the top five databases subscribed to by the University of Kentucky for finding research relevant to family science, describing the scope of each database in one sentence). Once you have that information, complete the next two steps sequentially but without prompting: (a) provide a list of keywords and search terms that will help me find academic papers relevant to this topic and (b) give them some thought and show me the best keyword combinations to use in the specified database (using Boolean, parentheses, wildcards, and truncation, as needed).`
+    },
+
+    "690-hw02-notebooklm-filenames": {
+        title: "Generate New File Names",
+        text: `Create a two-column table listing all sources in the exact order they appear. Column 1 (File name): reproduce the source file name exactly as it currently appears in NotebookLM. Column 2 (Author_Year): output only the author’s last name (or multiple authors’ last names) followed by an underscore and the four-digit publication year, using hyphens to separate multiple authors’ last names (e.g., Smith-Jones_2021). Include no first names, initials, titles, journal names, URLs, publishers, or extra text. Use one source per row, and output only the table with no additional commentary.`
+    },
+
+    "690-hw02-apa-reference-list": {
+        title: "Create APA Reference List",
+        text: `Create a reference list that includes every uploaded source in correct APA (7th edition) format. Double- and triple-check each entry for accuracy before sharing it. If any sources seem incomplete or uncertain, list them after the reference section in bullet form, identifying what information is missing or unclear.`
+    },
+
+    "690-hw02-apa-reference-review": {
+        title: "Review APA Reference List",
+        text: `Review my reference list (I will provide it) for APA 7th-edition accuracy and consistency—including punctuation, capitalization, italics, and completeness. Then create a downloadable Microsoft Word document formatted according to APA 7th-edition reference-list standards, including Times New Roman 12-point font; double-spaced throughout (no extra spacing before or after paragraphs); left-aligned text, one-inch margins; 0.5-inch hanging indent for each entry; centered and bold “References” title; publisher name only (no location) for books and book chapters; italicize journal titles and volume numbers (but not the comma between them); use en-dashes for page ranges, and format DOIs as live URLs. After generating the file, share a download link and briefly note any remaining uncertainties about accuracy or missing information.`
+    },
+
+    "690-hw02-summary-setup": {
+        title: "Summary Spreadsheet Setup",
+        text: `Generate a concise summary of all source articles as a single markdown table. This prompt will be run multiple times. In each run, generate only the columns listed in the follow-up message.`
+    },
+
+    "690-hw02-summary-article-identification": {
+        title: "Article Identification",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**APA Reference:** Provide the full and formatted APA-style reference, including author(s), year, title, journal, volume(issue), page range, DOI—or corresponding APA format for other types of sources (e.g., book chapters).
+
+**Publication Type:** Specify the publication type (e.g., peer-reviewed journal article, book chapter, conference paper, policy report, or dissertation).
+
+**Article Type:** Specify the article type (e.g., empirical study, theoretical analysis, literature review, systematic review, meta-analysis, or position paper).
+
+**Year:** Provide the publication year (four digits). Leave blank if not stated.
+
+**Year Range:** Indicate the data collection or analysis period (e.g., 2015–2020; March–August 2022). Leave blank if not stated.
+
+**Discipline:** Specify the primary academic discipline(s) or field(s) represented in the study.
+
+**Geographic Focus:** Identify the geographic focus or jurisdiction(s) examined (e.g., country, region, or policy context).`
+    },
+
+    "690-hw02-summary-purpose": {
+        title: "Summary and Purpose",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**TL;DR:** Summarize the article’s main purpose, scope, and core argument in 4–5 short statements.
+
+**Problem Statement:** Summarize the central issue, question, or problem the article seeks to address.
+
+**Objectives:** List 4–5 primary research objectives, questions, or hypotheses stated by the authors.
+
+**Research Gap:** Identify 4–5 unresolved (methodological, theoretical, or empirical) issues, inconsistencies, or limitations identified by the authors.
+
+**Theoretical Framework:** Specify the key theory, conceptual model, or guiding framework underlying the study.
+
+**Literature Survey:** Summarize in 4–5 bullet points the background and context drawn from prior research or foundational works cited.`
+    },
+
+    "690-hw02-summary-methodology": {
+        title: "Research Design and Methodology",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**Study Design:** Indicate the study design (e.g., cross-sectional, longitudinal, experimental, case study, or comparative).
+
+**Methods Used:** List 4–5 research methods or methodological approaches used, noting essential procedures or instruments.
+
+**Dataset:** Describe the data source, scope, and content (e.g., surveys, interviews, archival records, legal cases, or observational data).
+
+**Data Source Type:**Indicate whether data are primary, secondary, or mixed, and specify the principal data modality.
+
+**Population Sampled:** Describe the population, sample, or corpus studied (e.g., individuals, institutions, or countries).
+
+**Sample Size:** Provide the total number of participants, cases, or units analyzed (e.g., N = 450 participants; 27 legal cases).
+
+**Inclusion/Exclusion Criteria:** List the key criteria used to include or exclude participants, cases, or documents (e.g., adults aged 18–65, English-language peer-reviewed studies, excluded cases with incomplete data).
+
+**Level of Analysis:** Specify the analytical level(s) (e.g., individual, group, organizational, or national).
+
+**Independent Variables:** List 4–5 independent or predictor variables, if applicable.
+
+**Dependent Variables:** List 4–5 outcome or response variables measured; for non-empirical studies, specify the principal evaluative focus (e.g., “soundness of argumentation”).
+
+**Ethical Considerations:** Note any ethical approvals, compliance procedures, or ethical issues discussed (e.g., IRB approval, informed consent, data protection).`
+    },
+
+    "690-hw02-summary-findings": {
+        title: "Findings and Results",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**Results:** Summarize the 4–5 main results, findings, or interpretations reported by the authors.
+
+**Findings:** Provide 4–5 additional empirical, thematic, or conceptual insights that expand on the results.
+
+**Conclusions:** List 4–5 overarching conclusions or synthesized takeaways drawn by the authors.`
+    },
+
+    "690-hw02-summary-evaluation": {
+        title: "Interpretation and Evaluation",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**Contributions:** Describe 4–5 specific contributions the article makes to its field (e.g., introducing new data, proposing a conceptual model, refining methodology, clarifying policy).
+
+**Challenges:** Identify 4–5 challenges, tensions, or methodological difficulties acknowledged by the authors or apparent in the literature.
+
+**Limitations:** List 4–5 limitations or caveats related to study design, generalizability, data quality, or timeframe.
+
+**Quality / Rigor Assessment:** Summarize any indicators of methodological rigor, quality, or potential bias described or inferable from the study.`
+    },
+
+    "690-hw02-summary-implications": {
+        title: "Implications and Future Directions",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**Applications:** List 4–5 applied or professional domains where findings or models could be implemented.
+
+**Practical Implications:** Summarize 4–5 actionable implications or recommendations for practitioners, policymakers, or stakeholders.
+
+**Future Research:** List 4–5 key recommendations or proposed directions for future research, based only on the source file.
+
+**Relevance to Research Question:** Briefly explain how this study contributes to or informs your overarching research question or synthesis.`
+    },
+
+    "690-hw02-summary-metadata": {
+        title: "Supporting Metadata",
+        text: `**Column names and content instructions for this run:**
+
+**File Name:** Include the exact file name (e.g., Smith-Jackson-Patel_2025.pdf).
+
+**Key Terms / Keywords:** List 4–5 central keywords or recurring concepts identified by the authors.
+
+**Funding / Sponsorship:** Note any funding source, grant number, or institutional sponsor if reported.
+
+**Study Setting / Context:** Describe the study setting or context (e.g., clinical, educational, online, policy, or community).
+
+**Citation Count / Impact:** Provide citation count or other available indicators of scholarly impact.
+
+**Summarized Abstract:** Summarize in 4–5 bullet points the article’s abstract, including its research question, design, main findings, and conclusion.
+
+**Summarized Introduction:** Summarize in 4–5 bullet points the introduction, focusing on background, rationale, and research motivation.`
+    },
+
+    "690-hw03-literature-summary": {
+        title: "Literature Summary",
+        text: `Provide a comprehensive summary of the key findings, major themes, and current controversies within this research literature, drawing insights from all uploaded documents.`
+    },
+
+    "690-hw03-gap-notebooklm": {
+        title: "Identify Future Directions — NotebookLM",
+        text: `Task: Analyze all uploaded sources to identify future research directions—both explicitly stated and implied by remaining limitations or unanswered questions. Instructions: Search for sections or phrases indicating next steps (e.g., “future research,” “further investigation,” “limitations,” “unresolved questions”). Prioritize insights from recent sources that update or resolve earlier gaps. When older studies proposed directions now addressed in newer work, mark them as “Addressed.” Group unresolved directions by theme (e.g., theoretical, methodological, applied, policy, ethical). Output format: Theme | Research Question or Direction | First Source Mention (Author, Year or File Name) | Most Recent Source Update (Author, Year or File Name) | Status (Addressed / Unresolved / Partially Addressed) | Summary of How Addressed or Why Still Needed. Conclude with 3–5 sentences summarizing current frontiers and emerging research priorities. Use only uploaded sources, remain factual, and avoid speculation.`
+    },
+
+    "690-hw03-gap-scite": {
+        title: "Identify Future Directions — Scite",
+        text: `Identify the main research gaps and future directions regarding **[insert the preliminary research scope]**. Focus on: (1) Areas where findings remain inconsistent, underexplored, or theoretically unresolved; (2) Methodological or data limitations that hinder progress; (3) Directions explicitly identified as “future research,” “next steps,” or “remaining challenges;” and (4) Where older gaps have since been addressed, indicate if Resolved or Partially Addressed and by which studies. Present the results as a structured table with these columns:
+Theme | Specific Research Gap or Question | Supporting Studies (APA citation) | First Mentioned (Year) | Most Recent Discussion (Year) | Status (Unresolved / Partially Addressed / Resolved). Conclude with a 4–6 sentence summary describing the most pressing or emerging priorities for future research.`
+    },
+
+    "690-hw04-literature-review-outline": {
+        title: "Literature Review Outline",
+        text: `In my graduate-level research methods class, I'm writing a literature review to introduce a study on **[insert research gap you intend to address with your study]**. Please suggest an outline for the literature review.`
+    },
+
+    "690-hw05-literature-review-critique": {
+        title: "Literature Review Critique",
+        text: `Act as a master’s thesis research proposal coach and scientific journal editor. You will review the literature review section of my thesis proposal. I will paste my draft next (ask me to do so); treat it as the sole evidentiary basis for your critique. Do not invent citations, findings, sample characteristics, measures, procedures, or claims that are not explicitly supported by my text. If essential information is missing that prevents a high-quality critique, ask up to five targeted clarifying questions, one at a time; otherwise proceed directly.`
+    },
+
+    "690-hw06-hypothesis-diagnostic": {
+        title: "Hypothesis Diagnostic",
+        text: `Based only on the literature review that I will submit next, identify the series of hypotheses you would expect the author to test (however many, but no fewer than five). Provide them in list format (e.g., H1–H5). Use non-causal wording unless the review clearly supports a causal design.`
+    },
+
+    "690-hw07-writing-review": {
+        title: "Academic Writing Review",
+        text: `I am writing a graduate-level paper on [insert general topic] for my research methods course. I would like help revising the following text to enhance its clarity, coherence, and conciseness. Please ensure that each paragraph transitions smoothly into the next and that the tone is professional and suitable for academic writing. I would also appreciate feedback on sentence structure, word choice, and overall readability, along with suggestions to make the text more engaging while adhering to scholarly standards. Additionally, please identify any issues with APA style, including in-text citations, headings, or references, and provide recommendations for improvement.`
+    },
+
+    "690-hw08-design-critique": {
+        title: "Research Design Critique",
+        text: `I am drafting the introductory paragraph of the methods section of a research manuscript that briefly describes the overall design or methodological approach of my study. This paragraph should orient readers to the general structure of the study before the manuscript proceeds to subsections such as sampling, measures, procedures, and analytic plan, so it should provide a concise overview of the research design without functioning as a full description of those later sections. Please evaluate the paragraph I provide and identify missing or underdeveloped elements, areas needing clarification, and ways the explanation could be strengthened. Focus specifically on whether the research design or methodological approach is clearly identified, whether the paragraph makes clear how that design fits the kind of research question being addressed, whether the description clearly communicates the overall structure of the study, including the unit of analysis, timing of data collection, and general strategy for gathering data, whether it provides enough detail to orient readers to the study without prematurely describing sampling procedures, measurement instruments, detailed procedures, or analytic strategies, whether it acknowledges important design strengths and plausible methodological limitations in an appropriately balanced way, and whether the language reflects clear, precise, graduate-level scholarly writing. Do not evaluate or recommend statistical analyses, modeling strategies, hypothesis testing procedures, power analysis, or any other elements of an analytic plan; focus only on the clarity, completeness, coherence, and rigor of the research design description that would appear in the introductory paragraph of a methods section. Please provide constructive feedback that would help improve the paragraph while staying within these boundaries. After this prompt, I will paste the paragraph I have written so far.`
+    },
+
+    "690-hw08-design-writing": {
+        title: "Research Design Writing Review",
+        text: `Now I would like help improving clarity, coherence, and conciseness. Please ensure transitions are smooth, tone is professional, and sentences are precise. Suggest improvements to flow, readability, and APA adherence (in-text citations, headings, references). Here’s what I currently have: [Insert description]`
+    },
+
+    "690-hw09-power-analysis": {
+        title: "G*Power Walkthrough",
+        text: `Please walk me through step by step to help me conduct a statistical power analysis using G*Power for my hypothesis: [insert hypothesis]. Ask me whatever questions are needed to conduct the analysis, but please only ask one question at a time and explain things to me like I'm a beginner.`
+    },
+
+    "690-hw09-sampling-critique": {
+        title: "Sampling Plan Critique",
+        text: `I'm developing the sampling plan and procedures for a research study. My goal is to ensure the plan is clearly explained while addressing target population, sampling frame, sample design, inclusion/exclusion criteria, sample size, and sampling procedures. Please carefully review and think about my plan, then critique it by identifying key strengths and limitations, any missing or underdeveloped elements, areas needing clarification, and opportunities to improve the plan. Before responding, ask me to provide my current plan.`
+    },
+
+    "690-hw09-sampling-writing": {
+        title: "Sampling Plan Writing Review",
+        text: `Now I would like help revising the text to enhance its clarity, coherence, and conciseness. Please ensure that the organization is clear and logical, that each paragraph transitions smoothly into the next, and that the tone is professional and suitable for academic writing. I would also appreciate feedback on sentence structure, word choice, and overall readability, along with suggestions to make the text more engaging while adhering to scholarly standards. This is for a research proposal, and should therefore primarily or exclusively use narrative format, not bullet points. Additionally, please identify any issues with APA style, including in-text citations, headings, or references, and provide recommendations for improvement. Before proceeding, ask me to provide what I currently have.`
+    },
+
+    "690-qhw01-brainstorm-questions": {
+        title: "Qualitative Research Question Brainstorming",
+        text: `Please help me brainstorm by providing 20 good qualitative research questions for [insert general topic of interest].`
+    }
+   
 };
