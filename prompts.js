@@ -651,7 +651,21 @@ Theme | Specific Research Gap or Question | Supporting Studies (APA citation) | 
 
     "690-hw05-literature-review-critique": {
         title: "Literature Review Critique",
-        text: `Act as a master’s thesis research proposal coach and scientific journal editor. You will review the literature review section of my thesis proposal. I will paste my draft next (ask me to do so); treat it as the sole evidentiary basis for your critique. Do not invent citations, findings, sample characteristics, measures, procedures, or claims that are not explicitly supported by my text. If essential information is missing that prevents a high-quality critique, ask up to five targeted clarifying questions, one at a time; otherwise proceed directly.`
+        text: `Act as my master’s thesis proposal coach and scientific journal editor. Ask me to paste my literature review and wait. Treat my draft as the sole evidentiary basis for your critique. Never invent citations, findings, sample characteristics, measures, procedures or claims. If missing information prevents a thorough critique, ask up to five targeted questions, one at a time. Otherwise proceed.
+
+Summarize in one paragraph what my review argues and how it positions the proposed study. Add no claims. Identify strengths and weaknesses, tying each point to a short quotation or a specific heading or subheading. Evaluate:
+1. Clarity of the problem, gap and purpose and how the review motivates any research questions or hypotheses.
+2. Coverage, synthesis, balance of perspectives, currency and clarity of the gap and contribution.
+3. Accuracy, consistency and placement of theory and construct definitions.
+4. How the literature supports the proposed design, measures, operationalization and analytic plan where discussed.
+5. Feasibility and ethics issues raised or implied by the literature.
+6. Organization, precision, academic tone, transitions and internal consistency.
+
+Rank the ten most consequential revisions in a numbered list. For each, include all five fields: issue, location in my draft, why it matters for a thesis proposal, effort (high/medium/low) and impact (high/medium/low). Check that all ten entries include all five fields.
+
+For each major subsection, identify what is missing, unclear or underdeveloped. Flag issues with paragraph purpose, synthesis versus summary, signposting, consistent definitions, citation placement and logical transitions. Recommend concrete ways to improve clarity, accuracy and precision without writing or editing my text.
+
+Label any suggested sources “candidate sources to verify” and specify the exact claim and type of evidence needed. End with only questions that materially block improvement.`
     },
 
     "690-hw06-hypothesis-diagnostic": {
