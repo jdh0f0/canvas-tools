@@ -706,6 +706,11 @@ Label any suggested sources “candidate sources to verify” and specify the ex
     "690-qhw01-brainstorm-questions": {
         title: "Qualitative Research Question Brainstorming",
         text: `Please help me brainstorm by providing 20 good qualitative research questions for [insert general topic of interest].`
+    },
+
+    "690-ca-practice": {
+        title: "Comprehension Assessment Practice",
+        text: `Quiz me`
     }
    
 };
