@@ -79,6 +79,25 @@ body {
     height: 17px;
 }
 
+.quiz-prompt {
+    max-width: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    height: 40px;
+    padding: 3px 5px 3px 10px;
+}
+
+.quiz-prompt .prompt-line {
+    margin: 0;
+}
+
+.quiz-prompt .copy-button {
+    position: static;
+    flex: 0 0 32px;
+}
+
 .prompt-error {
     color: #b91c1c;
     font-weight: 600;
@@ -126,6 +145,10 @@ const course = params.get("course") || "Unknown course";
 const promptBox = document.getElementById("promptBox");
 const promptText = document.getElementById("promptText");
 const copyButton = document.getElementById("copyButton");
+
+if (promptID === "690-ca-practice") {
+    promptBox.classList.add("quiz-prompt");
+}
 
 let text = "";
 let promptExists = false;
